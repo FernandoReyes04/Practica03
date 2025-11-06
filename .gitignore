@@ -1,0 +1,30 @@
+# === Entorno Virtual ===
+# Ignora tu carpeta .venv que contiene todos los paquetes instalados
+.venv/
+venv/
+env/
+
+# === Cache de Python ===
+# Ignora la carpeta de archivos compilados de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# === Cache de Pytest ===
+# Ignora la carpeta de cache de pytest
+.pytest_cache/
+
+# === Reportes de Cobertura ===
+# Ignora los resultados generados por coverage.py
+.coverage
+htmlcov/
+
+# === Metadatos del Editor ===
+# Ignora la configuración local de VS Code
+.vscode/
+
+# === Archivos de Sistema Operativo ===
+# Ignora archivos de sistema de Windows
+Thumbs.db
+desktop.ini
